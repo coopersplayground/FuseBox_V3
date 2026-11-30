@@ -5,7 +5,7 @@
  *
  * The box authenticates with its own per-device token. This service holds
  * the owner's Meta Model API key in its environment only, forwards the two
- * cloud jobs (Muse Spark chat, Muse Voice Transcribe), meters usage per
+ * cloud jobs (assistant chat and voice transcription), meters usage per
  * device, enforces per-device daily caps, and serves signed update
  * releases. It is a dumb pipe: request/response bodies are never logged
  * or stored — only counters are.
